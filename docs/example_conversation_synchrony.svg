@@ -106,10 +106,10 @@
 <rect x="1010" y="931" width="22" height="22" rx="3" fill="#D5EFEC" stroke="#009B8A" stroke-width="2"/>
 <text x="1042" y="950" font-size="24" fill="#22201E" font-weight="400" text-anchor="start">co-construction coded by the LLM (turns 6–10)</text>
 <rect x="1010" y="967" width="22" height="22" rx="3" fill="#C9CED8"/>
-<text x="1042" y="986" font-size="24" fill="#22201E" font-weight="400" text-anchor="start">where 95% of this couple’s random moments fall</text>
+<text x="1042" y="986" font-size="24" fill="#22201E" font-weight="400" text-anchor="start">range of synchrony at random moments (middle 95%)</text>
 <rect x="1010" y="1003" width="22" height="22" rx="3" fill="#9AA3B2"/>
-<text x="1042" y="1022" font-size="24" fill="#22201E" font-weight="400" text-anchor="start">who is talking, turn by turn</text>
+<text x="1042" y="1022" font-size="24" fill="#22201E" font-weight="400" text-anchor="start">current speaker</text>
 <rect x="1010" y="1039" width="22" height="22" rx="6" fill="#FFFFFF" stroke="#F2542D" stroke-width="3"/>
 <rect x="1036" y="1039" width="22" height="22" rx="6" fill="#FFFFFF" stroke="#FF8C42" stroke-width="3"/>
-<text x="1068" y="1058" font-size="24" fill="#22201E" font-weight="400" text-anchor="start">turns spoken at the low point and at the peak</text>
+<text x="1068" y="1058" font-size="24" fill="#22201E" font-weight="400" text-anchor="start">turns during the low point and the peak</text>
 </svg>

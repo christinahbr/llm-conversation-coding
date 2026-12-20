@@ -15,11 +15,17 @@ The codes follow the generalized shared reality (SR-G) scheme of Rossignac-Milon
 
 Each coded moment records its first and last turn, a confidence level, any other codes the model considered, and a short rationale. The model also lists moments it considered and rejected, so its near-misses are easy to review.
 
+## Transcripts
+
+![Transcription pipeline: recorded audio is transcribed by WhisperX, corrected by a research assistant in Excel and ELAN, and split into turns](docs/transcription_pipeline.svg)
+
+The couples' conversations were transcribed with WhisperX using the large-v2 model, which gives each word a time and each stretch of speech a speaker label. A research assistant then corrected the speakers and misheard words in Excel, and the same assistant fixed the start and end time of each turn in ELAN. The finished transcripts were split into turns, each with an ID, a speaker, start and end times, and its text.
+
 ## Coding pipeline
 
-![Coding process: a transcript and the coding prompt go to Claude for a first pass and a gap-check pass, producing codes that were checked against expert codes](docs/coding_process.svg)
+![A worked example: the first pass codes a co-construction in a made-up transcript, the gap check adds a thought similarity it missed, and each code comes back in a fixed format](docs/coding_worked_example.svg)
 
-Each turn in a transcript has a unit ID, the speaker, its start and end time, and the text. Laughter is shown for context but is never coded. The [demo transcript](example/demo_affiliation.txt) shows the format.
+The figure above walks through part of the made-up [demo transcript](example/demo_affiliation.txt), and the code shown at the bottom was written for illustration rather than returned by the model. In the transcripts the model sees, laughter is shown for context but is never coded.
 
 The [prompt](prompt/system_prompt.md) describes the study, defines the four codes, and gives decision rules for close calls, such as telling agreement apart from co-construction and deciding where a moment starts and ends. It illustrates each rule with a worked example.
 
@@ -41,7 +47,7 @@ The codes mark when shared reality happens in a conversation, so they can be lin
 
 ![One couple's conversation turn by turn, next to their left TPJ synchrony around a co-construction](docs/example_conversation_synchrony.svg)
 
-This example was chosen because it is a clear one. The left side shows one couple's conversation, and the right side shows their synchrony in the left temporoparietal junction, a region involved in understanding other people's thoughts. Synchrony fell to its low point about five seconds before partner B picked up partner A's idea, and it rose to a peak as the two built on the idea together. Synchrony is measured in 10-second windows, read 5 seconds later to allow for the slow blood-flow response, and shown relative to the same couple at random moments.
+This couple's co-construction had one of the six deepest dips among 100 co-construction moments in the subset of couples with the cleanest brain data. Both partners allowed their recordings to be used in publications. The left side shows the couple's conversation, and the right side shows their synchrony in the left temporoparietal junction, a region involved in understanding other people's thoughts. Synchrony fell to its low point about five seconds before partner B picked up partner A's idea, and it rose to a peak as the two built on the idea together. Synchrony is measured in 10-second windows, read 5 seconds later to allow for the slow blood-flow response, and shown relative to the same couple at random moments.
 
 ## Examples in the prompt
 

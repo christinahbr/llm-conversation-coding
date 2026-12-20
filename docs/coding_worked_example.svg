@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 930" width="1600" height="930" font-family="Figtree, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<rect width="1600" height="930" fill="#FFFFFF"/>
+<text x="40" y="50" font-size="26" fill="#5C5753" font-weight="600" text-anchor="start" xml:space="preserve">Part of the made-up demo transcript</text>
+<text x="70" y="100" font-size="24" fill="#5C5753" font-weight="700" text-anchor="end" xml:space="preserve">5</text>
+<text x="90" y="100" font-size="24" fill="#22201E" font-weight="700" text-anchor="start" xml:space="preserve">A</text>
+<text x="124" y="100" font-size="24" fill="#22201E" font-weight="400" text-anchor="start" xml:space="preserve">Like when the flight got canceled in March, we just kind of…</text>
+<text x="70" y="146" font-size="24" fill="#5C5753" font-weight="700" text-anchor="end" xml:space="preserve">6</text>
+<text x="90" y="146" font-size="24" fill="#22201E" font-weight="700" text-anchor="start" xml:space="preserve">B</text>
+<text x="124" y="146" font-size="24" fill="#22201E" font-weight="400" text-anchor="start" xml:space="preserve">Turned it into a road trip.</text>
+<text x="70" y="192" font-size="24" fill="#5C5753" font-weight="700" text-anchor="end" xml:space="preserve">7</text>
+<text x="90" y="192" font-size="24" fill="#22201E" font-weight="700" text-anchor="start" xml:space="preserve">A</text>
+<text x="124" y="192" font-size="24" fill="#22201E" font-weight="400" text-anchor="start" xml:space="preserve">Yes, exactly, we turned it into a road trip.</text>
+<text x="70" y="238" font-size="24" fill="#5C5753" font-weight="700" text-anchor="end" xml:space="preserve">8</text>
+<text x="90" y="238" font-size="24" fill="#22201E" font-weight="700" text-anchor="start" xml:space="preserve">B</text>
+<text x="124" y="238" font-size="24" fill="#22201E" font-weight="400" text-anchor="start" xml:space="preserve">And honestly that was one of the best weekends we’ve had.</text>
+<text x="70" y="284" font-size="24" fill="#5C5753" font-weight="700" text-anchor="end" xml:space="preserve">9</text>
+<text x="90" y="284" font-size="24" fill="#22201E" font-weight="700" text-anchor="start" xml:space="preserve">A</text>
+<text x="124" y="284" font-size="24" fill="#22201E" font-weight="400" text-anchor="start" xml:space="preserve">It was. We still talk about that diner in the middle of nowhere.</text>
+<text x="118" y="330" font-size="26" fill="#5C5753" font-weight="400" text-anchor="start" xml:space="preserve">⋮</text>
+<text x="70" y="376" font-size="24" fill="#5C5753" font-weight="700" text-anchor="end" xml:space="preserve">13</text>
+<text x="90" y="376" font-size="24" fill="#22201E" font-weight="700" text-anchor="start" xml:space="preserve">B</text>
+<text x="124" y="376" font-size="24" fill="#22201E" font-weight="400" text-anchor="start" xml:space="preserve">Like you’ll just put on a show and not ask me a million questions.</text>
+<text x="70" y="422" font-size="24" fill="#5C5753" font-weight="700" text-anchor="end" xml:space="preserve">14</text>
+<text x="90" y="422" font-size="24" fill="#22201E" font-weight="700" text-anchor="start" xml:space="preserve">A</text>
+<text x="124" y="422" font-size="24" fill="#22201E" font-weight="400" text-anchor="start" xml:space="preserve">I was literally just about to say that, the space thing.</text>
+<path d="M900 74 h14 V294 h-14" fill="none" stroke="#009B8A" stroke-width="4"/>
+<text x="934" y="162.0" font-size="24" fill="#007F73" font-weight="600" text-anchor="start" xml:space="preserve">The first pass codes these turns as a</text><text x="934" y="192.0" font-size="24" fill="#007F73" font-weight="600" text-anchor="start" xml:space="preserve">co-construction, because B finishes A’s</text><text x="934" y="222.0" font-size="24" fill="#007F73" font-weight="600" text-anchor="start" xml:space="preserve">sentence and both add to the memory.</text>
+<path d="M900 350 h14 V432 h-14" fill="none" stroke="#FF8C42" stroke-width="4"/>
+<text x="934" y="384.0" font-size="24" fill="#C25E1A" font-weight="600" text-anchor="start" xml:space="preserve">The gap check adds a thought</text><text x="934" y="414.0" font-size="24" fill="#C25E1A" font-weight="600" text-anchor="start" xml:space="preserve">similarity that the first pass missed.</text>
+<line x1="40" y1="488" x2="1560" y2="488" stroke="#E2DBD3" stroke-width="2"/>
+<text x="40" y="536" font-size="26" fill="#5C5753" font-weight="600" text-anchor="start" xml:space="preserve">Each code comes back in the same format. This is the gap check’s code, written for illustration.</text>
+<rect x="40" y="564" width="1520" height="336" rx="12" fill="#FAF8F5" stroke="#E2DBD3" stroke-width="2"/>
+<text x="68" y="608.0" font-size="23" fill="#22201E" font-weight="400" text-anchor="start" font-family="'SF Mono', Menlo, Consolas, monospace" xml:space="preserve">{</text><text x="68" y="642.04" font-size="23" fill="#22201E" font-weight="400" text-anchor="start" font-family="'SF Mono', Menlo, Consolas, monospace" xml:space="preserve">  &quot;code&quot;: &quot;TS&quot;,</text><text x="68" y="676.08" font-size="23" fill="#22201E" font-weight="400" text-anchor="start" font-family="'SF Mono', Menlo, Consolas, monospace" xml:space="preserve">  &quot;start_unit_id&quot;: &quot;demo_affiliation_0013&quot;,</text><text x="68" y="710.12" font-size="23" fill="#22201E" font-weight="400" text-anchor="start" font-family="'SF Mono', Menlo, Consolas, monospace" xml:space="preserve">  &quot;end_unit_id&quot;: &quot;demo_affiliation_0014&quot;,</text><text x="68" y="744.16" font-size="23" fill="#22201E" font-weight="400" text-anchor="start" font-family="'SF Mono', Menlo, Consolas, monospace" xml:space="preserve">  &quot;confidence&quot;: &quot;high&quot;,</text><text x="68" y="778.2" font-size="23" fill="#22201E" font-weight="400" text-anchor="start" font-family="'SF Mono', Menlo, Consolas, monospace" xml:space="preserve">  &quot;alternative_codes&quot;: [],</text><text x="68" y="812.24" font-size="23" fill="#22201E" font-weight="400" text-anchor="start" font-family="'SF Mono', Menlo, Consolas, monospace" xml:space="preserve">  &quot;rationale&quot;: &quot;A says they were about to say the same thing, an explicit</text><text x="68" y="846.28" font-size="23" fill="#22201E" font-weight="400" text-anchor="start" font-family="'SF Mono', Menlo, Consolas, monospace" xml:space="preserve">                sign that A already had the thought before B said it.&quot;</text><text x="68" y="880.3199999999999" font-size="23" fill="#22201E" font-weight="400" text-anchor="start" font-family="'SF Mono', Menlo, Consolas, monospace" xml:space="preserve">}</text>
+</svg>
