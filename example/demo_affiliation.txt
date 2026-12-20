@@ -1,0 +1,30 @@
+Conversation: demo / affiliation
+
+[demo_affiliation_0001] A (0.42s–1.10s): Okay.
+[demo_affiliation_0002] B (1.35s–4.80s): So, why do we work well together? Um.
+[demo_affiliation_0003] A (5.10s–9.62s): I think we're both pretty laid back, like we don't sweat the small stuff.
+[demo_affiliation_0004] B (9.90s–11.05s): Yeah, that's so true.
+[demo_affiliation_0005] A (11.80s–15.20s): Like when the flight got canceled in March, we just kind of...
+[demo_affiliation_0006] B (15.31s–17.94s): Turned it into a road trip.
+[demo_affiliation_0007] A (18.02s–19.88s): Yes, exactly, we turned it into a road trip.
+[demo_affiliation_0008] B (20.10s–24.75s): And honestly that was one of the best weekends we've had.
+[demo_affiliation_0009] A (25.02s–28.40s): It was. We still talk about that diner in the middle of nowhere.
+    (laughter B, 28.10s–29.30s: laugh-soft)
+[demo_affiliation_0010] B (29.55s–30.10s): Mhm.
+[demo_affiliation_0011] B (34.60s–40.12s): I also like that you always know when I need space after a long day.
+[demo_affiliation_0012] A (40.40s–41.05s): Yeah.
+[demo_affiliation_0013] B (41.30s–44.90s): Like you'll just put on a show and not ask me a million questions.
+[demo_affiliation_0014] A (45.20s–48.70s): I was literally just about to say that, the space thing.
+[demo_affiliation_0015] B (49.10s–51.30s): Really?
+[demo_affiliation_0016] A (51.42s–55.80s): Yeah, because you do the same for me when I come home from the lab.
+[demo_affiliation_0017] B (63.20s–66.85s): What else. Um.
+[demo_affiliation_0018] A (67.10s–71.40s): I think we're good at making decisions together.
+[demo_affiliation_0019] B (69.80s–72.20s): We're good at deciding stuff together.
+[demo_affiliation_0020] A (74.00s–77.92s): Like picking the apartment, that took us like a day.
+[demo_affiliation_0021] B (78.30s–83.15s): Because we both made a list first, so we already knew what mattered.
+[demo_affiliation_0022] A (83.40s–88.60s): Right, so we kind of agree on the big things before we even talk about them.
+[demo_affiliation_0023] B (88.90s–90.10s): Yeah, I agree with that.
+[demo_affiliation_0024] A (96.50s–101.20s): You're also really patient with me when I'm stressed.
+[demo_affiliation_0025] B (101.60s–103.00s): I try to be.
+[demo_affiliation_0026] B (103.40s–106.10s): You're patient with me too.
+[demo_affiliation_0027] A (106.50s–108.20s): Thanks.

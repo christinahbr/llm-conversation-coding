@@ -1,0 +1,7 @@
+conversation,code,start_unit_id,end_unit_id,note
+demo_affiliation,EA,demo_affiliation_0003,demo_affiliation_0004,claim and agreement
+demo_affiliation,CCI,demo_affiliation_0005,demo_affiliation_0009,unfinished sentence completed by B; A accepts; both add to the shared memory
+demo_affiliation,TS,demo_affiliation_0013,demo_affiliation_0014,explicit prior-thought marker
+demo_affiliation,SS,demo_affiliation_0018,demo_affiliation_0019,same meaning said at the same time (turns overlap by 1.6 s)
+demo_affiliation,CCI,demo_affiliation_0020,demo_affiliation_0023,partners build an explanation together; closing endorsement included
+demo_affiliation,EA,demo_affiliation_0024,demo_affiliation_0025,accepting a point about oneself
