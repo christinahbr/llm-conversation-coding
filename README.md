@@ -17,9 +17,9 @@ Each coded moment records its first and last turn, a confidence level, any other
 
 ## Transcripts
 
-![Transcription pipeline: recorded audio is transcribed by WhisperX, corrected by a research assistant in Excel and ELAN, and split into turns](docs/transcription_pipeline.svg)
+![Transcription pipeline: recorded audio is transcribed by WhisperX, corrected by a research assistant in Excel and ELAN, checked by one or two other research assistants, and split into turns](docs/transcription_pipeline.svg)
 
-The couples' conversations were transcribed with WhisperX using the large-v2 model, which gives each word a time and each stretch of speech a speaker label. A research assistant then corrected the speakers and misheard words in Excel, and the same assistant fixed the start and end time of each turn in ELAN. The finished transcripts were split into turns, each with an ID, a speaker, start and end times, and its text.
+The couples' conversations were transcribed with WhisperX using the large-v2 model, which gives each word a time and each stretch of speech a speaker label. A research assistant then corrected the speakers and misheard words in Excel, and the same assistant fixed the start and end time of each turn in ELAN. One or two other research assistants then checked every transcript. The finished transcripts were split into turns, each with an ID, a speaker, start and end times, and its text.
 
 ## Coding pipeline
 
