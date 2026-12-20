@@ -3,19 +3,19 @@
 <rect x="22.0" y="70" width="276" height="250" rx="14" fill="#FFFFFF" stroke="#22201E" stroke-width="3"/>
 <text x="44.0" y="122" font-size="28" fill="#22201E" font-weight="700" text-anchor="start">1. Transcript</text>
 <text x="44.0" y="172.0" font-size="24" fill="#22201E" font-weight="400" text-anchor="start">Each turn has an ID,</text><text x="44.0" y="202.0" font-size="24" fill="#22201E" font-weight="400" text-anchor="start">a speaker, times</text><text x="44.0" y="232.0" font-size="24" fill="#22201E" font-weight="400" text-anchor="start">and its text.</text>
-<line x1="306.0" y1="195.0" x2="330.0" y2="195.0" stroke="#5C5753" stroke-width="3"/><polygon points="334.0,186.0 346.0,195.0 334.0,204.0" fill="#5C5753"/>
+<line x1="307.0" y1="195.0" x2="322.0" y2="195.0" stroke="#5C5753" stroke-width="3"/><polygon points="321.0,187.0 333.0,195.0 321.0,203.0" fill="#5C5753"/>
 <rect x="342.0" y="70" width="276" height="250" rx="14" fill="#FFFFFF" stroke="#22201E" stroke-width="3"/>
 <text x="364.0" y="122" font-size="28" fill="#22201E" font-weight="700" text-anchor="start">2. Coding prompt</text>
 <text x="364.0" y="172.0" font-size="24" fill="#22201E" font-weight="400" text-anchor="start">It defines four codes</text><text x="364.0" y="202.0" font-size="24" fill="#22201E" font-weight="400" text-anchor="start">and gives rules for</text><text x="364.0" y="232.0" font-size="24" fill="#22201E" font-weight="400" text-anchor="start">close calls.</text>
-<line x1="626.0" y1="195.0" x2="650.0" y2="195.0" stroke="#5C5753" stroke-width="3"/><polygon points="654.0,186.0 666.0,195.0 654.0,204.0" fill="#5C5753"/>
+<line x1="627.0" y1="195.0" x2="642.0" y2="195.0" stroke="#5C5753" stroke-width="3"/><polygon points="641.0,187.0 653.0,195.0 641.0,203.0" fill="#5C5753"/>
 <rect x="662.0" y="70" width="276" height="250" rx="14" fill="#FFFFFF" stroke="#009B8A" stroke-width="3"/>
 <text x="684.0" y="122" font-size="28" fill="#009B8A" font-weight="700" text-anchor="start">3. First pass</text>
 <text x="684.0" y="172.0" font-size="24" fill="#22201E" font-weight="400" text-anchor="start">Claude codes every</text><text x="684.0" y="202.0" font-size="24" fill="#22201E" font-weight="400" text-anchor="start">moment of shared</text><text x="684.0" y="232.0" font-size="24" fill="#22201E" font-weight="400" text-anchor="start">reality it finds.</text>
-<line x1="946.0" y1="195.0" x2="970.0" y2="195.0" stroke="#5C5753" stroke-width="3"/><polygon points="974.0,186.0 986.0,195.0 974.0,204.0" fill="#5C5753"/>
+<line x1="947.0" y1="195.0" x2="962.0" y2="195.0" stroke="#5C5753" stroke-width="3"/><polygon points="961.0,187.0 973.0,195.0 961.0,203.0" fill="#5C5753"/>
 <rect x="982.0" y="70" width="276" height="250" rx="14" fill="#FFFFFF" stroke="#009B8A" stroke-width="3"/>
 <text x="1004.0" y="122" font-size="28" fill="#009B8A" font-weight="700" text-anchor="start">4. Gap check</text>
 <text x="1004.0" y="172.0" font-size="24" fill="#22201E" font-weight="400" text-anchor="start">A second pass looks</text><text x="1004.0" y="202.0" font-size="24" fill="#22201E" font-weight="400" text-anchor="start">for moments the first</text><text x="1004.0" y="232.0" font-size="24" fill="#22201E" font-weight="400" text-anchor="start">pass missed.</text>
-<line x1="1266.0" y1="195.0" x2="1290.0" y2="195.0" stroke="#5C5753" stroke-width="3"/><polygon points="1294.0,186.0 1306.0,195.0 1294.0,204.0" fill="#5C5753"/>
+<line x1="1267.0" y1="195.0" x2="1282.0" y2="195.0" stroke="#5C5753" stroke-width="3"/><polygon points="1281.0,187.0 1293.0,195.0 1281.0,203.0" fill="#5C5753"/>
 <rect x="1302.0" y="70" width="276" height="250" rx="14" fill="#FFFFFF" stroke="#22201E" stroke-width="3"/>
 <text x="1324.0" y="122" font-size="28" fill="#22201E" font-weight="700" text-anchor="start">5. Codes</text>
 <text x="1324.0" y="172.0" font-size="24" fill="#22201E" font-weight="400" text-anchor="start">Each code has a span,</text><text x="1324.0" y="202.0" font-size="24" fill="#22201E" font-weight="400" text-anchor="start">a confidence level and</text><text x="1324.0" y="232.0" font-size="24" fill="#22201E" font-weight="400" text-anchor="start">a rationale.</text>
